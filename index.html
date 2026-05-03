@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CricketPro - Gear Up Your Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">CricStore</h2>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Upgrade Your Cricket Game</h1>
+        <p>Premium bats, gloves, pads & more</p>
+        <button onclick="scrollToSection('services')">Shop Now</button>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        CricketPro delivers high-quality cricket equipment for beginners and professionals. 
+        Built for performance, designed for champions.
+    </p>
+</section>
+
+<!-- PRODUCTS -->
+<section id="services" class="section">
+    <h2>Our Products</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC8dqn9WVSBqCtRjRv2DnASJya3UrjjWdH2g&s" alt="Bat">
+            <h3>Premium Bats</h3>
+            <p>Lightweight & powerful English willow bats.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjIwedZ9QcT8G7HAPxMY2AuYrlJlxgnuf3EQ&s" alt="Gloves">
+            <h3>Gloves</h3>
+            <p>Comfortable and high-grip batting gloves.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAZ9OxQ72P2MkA2eIlfPKu-Yn1SZo0yGuLEg&s" alt="Pads">
+            <h3>Pads</h3>
+            <p>Maximum protection with lightweight design.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FAQ ACCORDION -->
+<section class="section">
+    <h2>FAQs</h2>
+
+    <div class="faq">
+        <div class="faq-item">
+            <h3 onclick="toggleFAQ(this)">Which bat is best for beginners?</h3>
+            <p>Lightweight Kashmir willow bats are ideal for beginners.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3 onclick="toggleFAQ(this)">Do you offer return policy?</h3>
+            <p>Yes, 7-day easy return policy available.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="formMsg"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 CricStore. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
